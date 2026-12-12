@@ -1,0 +1,145 @@
+cv:
+  name: Anouar Nechi
+  label: PhD Candidate, Efficient & Trustworthy AI for 6G
+  location: Lübeck, Germany
+  summary: >
+    PhD candidate (defense pending) at the University of Lübeck, researching efficient and trustworthy AI for 6G and
+    terahertz communication. FPGA acceleration of deep learning, reinforcement learning for beam management and
+    real-time perception on edge devices. Co-founder of an AI start-up for dental X-ray diagnosis.
+
+  social_networks:
+    - network: LinkedIn
+      username: anouar-nechi
+
+  sections:
+    Experience:
+      - company: Institute of Computer Engineering, University of Lübeck
+        position: Research Assistant
+        location: Lübeck, Germany
+        start_date: 2018-06
+        end_date: present
+        highlights:
+          - "EU project AIMS5.0: co-developed a mobile sensor platform fusing a ToF camera and mmWave radar (Kalman filter) for real-time person segmentation and tracking at up to 20 FPS on an NVIDIA Jetson Orin NX"
+          - "AIMS5.0: built a SAM 3 text-prompt annotation framework that auto-labels images for YOLO training"
+          - "DFG project Meteracom: deep networks for automatic modulation recognition in terahertz links, a trustworthiness model for DNNs, and FPGA acceleration of beam tracking and discovery"
+          - "Meteracom: multi-agent reinforcement learning for mmWave/THz beam codebooks; SAC reached up to 98% of the ideal gain and converged 2-5x faster than DDPG and TD3"
+          - "Doctoral research: RobWDM near-field localization around LightCNN (4.7K parameters), implemented with Vivado HLS on an AMD Xilinx ZCU104 at 51 µs and 0.157 W"
+          - "EU project Productive4.0: extended and benchmarked a RISC-V virtual prototype with a custom bit-manipulation instruction set"
+      - company: AI Diagnosis Vision
+        position: Co-founder
+        location: Tunis, Tunisia
+        start_date: 2020-05
+        end_date: 2022
+        highlights:
+          - AI analysis of dental panoramic radiographs (tooth enumeration, detection of jaw anomalies such as cysts)
+          - Optimized the model for higher inference speed and lower memory use
+          - Managed the engineering team
+      - company: Akkurad GmbH
+        position: Graduation Internship
+        location: Hennef, Germany
+        start_date: 2015-02
+        end_date: 2015-06
+        highlights:
+          - Design of an electrical control unit for a brushless DC motor
+
+    Education:
+      - institution: University of Lübeck
+        location: Lübeck, Germany
+        area: Computer Engineering
+        studyType: PhD candidate
+        start_date: 2018
+        end_date: present
+        highlights:
+          - "Thesis: Efficient AI Architectures for Trustworthy Intelligence in 6G Communication (defense pending)"
+      - institution: National Engineering School of Tunis (ENIT), Erasmus+ joint degree with TU Braunschweig
+        location: Tunis, Tunisia
+        area: Information System Techniques
+        studyType: M.Sc.
+        start_date: 2015-09
+        end_date: 2016-09
+        highlights:
+          - "Thesis at TU Braunschweig: fault-tolerant multi-core system"
+      - institution: Higher Institute of Computer Science (ISI)
+        location: Ariana, Tunisia
+        area: Computer Science, Industrial Systems
+        studyType: Engineer's Degree
+        start_date: 2012-09
+        end_date: 2015-06
+      - institution: Higher Institute of Computer Science (ISI)
+        location: Ariana, Tunisia
+        area: Computer Science, Embedded Systems
+        studyType: B.Sc.
+        start_date: 2009-09
+        end_date: 2012-06
+
+    Publications:
+      - title: "RobWDM: Hardware-Accelerated CNN Meeting Wavenumber-Domain Method for Robust Near-Field Sensing"
+        publisher: "2026 22nd International Conference on Wireless and Mobile Computing, Networking and Communications (WiMob)"
+        releaseDate: 2026
+      - title: "IMS: Intelligent Hardware Monitoring System for Secure SoCs"
+        publisher: "2026 Design, Automation & Test in Europe Conference (DATE)"
+        releaseDate: 2026
+      - title: "Robust Beam Codebooks for mmWave/THz Systems: Toward a Stochastic RL Approach"
+        publisher: "2026 IEEE International Conference on Communications Workshops (ICC Workshops)"
+        releaseDate: 2026
+      - title: "Hardware Acceleration"
+        publisher: "Metrology for THz Communications: Findings from DFG FOR 2863 Meteracom"
+        releaseDate: 2026
+      - title: "Trustworthy Modulation Recognition"
+        publisher: "Metrology for THz Communications: Findings from DFG FOR 2863 Meteracom"
+        releaseDate: 2026
+      - title: "Device Discovery"
+        publisher: "Metrology for THz Communications: Findings from DFG FOR 2863 Meteracom"
+        releaseDate: 2026
+      - title: "Fast Reinforcement Learning for Robust Beam Codebooks in Future Communication Systems"
+        publisher: "IEEE Transactions on Communications"
+        releaseDate: 2025
+      - title: "Multi-Partner Project: Artificial Intelligence in Manufacturing Leading to Sustainability and the Consideration of Human Aspects (AIMS5.0)"
+        publisher: "2025 Design, Automation & Test in Europe Conference (DATE)"
+        releaseDate: 2025
+      - title: "Beam Tracking and Switching"
+        publisher: "Metrology for THz Communications: Findings from DFG FOR 2863 Meteracom"
+        releaseDate: 2025
+      - title: "Reconfigurable Edge Hardware for Intelligent IDS: Systematic Approach"
+        publisher: "International Symposium on Applied Reconfigurable Computing"
+        releaseDate: 2024
+      - title: "German Perspective on 6G: Use Cases, Technical Building Blocks and Requirements. Insights by the 6G Platform Germany"
+        publisher: "FAU University Press"
+        releaseDate: 2024
+      - title: "FPGA-based Deep Learning Inference Accelerators: Where Are We Standing?"
+        publisher: "ACM Transactions on Reconfigurable Technology and Systems"
+        releaseDate: 2023
+      - title: "Practical Trustworthiness Model for DNN in Dedicated 6G Application"
+        publisher: "2023 19th International Conference on Wireless and Mobile Computing, Networking and Communications (WiMob)"
+        releaseDate: 2023
+      - title: "A Comparative Survey of Open-Source Application-Class RISC-V Processor Implementations"
+        publisher: "Proceedings of the 18th ACM International Conference on Computing Frontiers"
+        releaseDate: 2021
+
+    Skills:
+      - name: AI / ML
+        keywords: "PyTorch, TensorFlow/Keras, scikit-learn, NumPy, ONNX, quantization, pruning, reinforcement learning, trustworthy AI"
+      - name: FPGA and hardware
+        keywords: "VHDL, Vivado, Vivado HLS, Xilinx Vitis IDE, RISC-V, hardware security monitoring"
+      - name: Wireless
+        keywords: "Sionna, MATLAB, beam management, automatic modulation recognition, THz/6G"
+      - name: Programming and tools
+        keywords: "Python, C/C++, Linux, Git, Docker"
+
+    Languages:
+      - name: Arabic
+        summary: Native
+      - name: English
+        summary: C1
+      - name: French
+        summary: C1
+      - name: German
+        summary: B1
+
+    Certificates:
+      - name: PUMP+AI ACM Summer School
+        date: 2024-07
+        issuer: Barcelona Supercomputing Center
+      - name: ACACES International Summer School
+        date: 2018-07
+        issuer: HiPEAC, Fiuggi, Italy
