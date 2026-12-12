@@ -3,9 +3,9 @@ cv:
   label: PhD Candidate, Efficient & Trustworthy AI for 6G
   location: Lübeck, Germany
   summary: >
-    PhD candidate (defense pending) at the University of Lübeck, researching efficient and trustworthy AI for 6G and
+    PhD candidate at the University of Lübeck, researching efficient and trustworthy AI for 6G and
     terahertz communication. FPGA acceleration of deep learning, reinforcement learning for beam management and
-    real-time perception on edge devices. Co-founder of an AI start-up for dental X-ray diagnosis.
+    real-time perception on edge devices.
 
   social_networks:
     - network: LinkedIn
@@ -25,15 +25,6 @@ cv:
           - "Meteracom: multi-agent reinforcement learning for mmWave/THz beam codebooks; SAC reached up to 98% of the ideal gain and converged 2-5x faster than DDPG and TD3"
           - "Doctoral research: RobWDM near-field localization around LightCNN (4.7K parameters), implemented with Vivado HLS on an AMD Xilinx ZCU104 at 51 µs and 0.157 W"
           - "EU project Productive4.0: extended and benchmarked a RISC-V virtual prototype with a custom bit-manipulation instruction set"
-      - company: AI Diagnosis Vision
-        position: Co-founder
-        location: Tunis, Tunisia
-        start_date: 2020-05
-        end_date: 2022
-        highlights:
-          - AI analysis of dental panoramic radiographs (tooth enumeration, detection of jaw anomalies such as cysts)
-          - Optimized the model for higher inference speed and lower memory use
-          - Managed the engineering team
       - company: Akkurad GmbH
         position: Graduation Internship
         location: Hennef, Germany
@@ -50,7 +41,7 @@ cv:
         start_date: 2018
         end_date: present
         highlights:
-          - "Thesis: Efficient AI Architectures for Trustworthy Intelligence in 6G Communication (defense pending)"
+          - "Thesis: Efficient AI Architectures for Trustworthy Intelligence in 6G Communication"
       - institution: National Engineering School of Tunis (ENIT), Erasmus+ joint degree with TU Braunschweig
         location: Tunis, Tunisia
         area: Information System Techniques
